@@ -11,7 +11,7 @@ from langchain_community.chat_models import ChatOllama  # local ollama should be
 # llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
 # from langchain_openai import ChatOpenAI   # api key needed
-# llm = ChatOpenAI(temperature=0, model="gpt-5"
+# llm = ChatOpenAI(temperature=0, model="gpt-5")
 
 # from langchain_google_vertexai import ChatVertexAI  # need to enable apis or set credentials
 # llm = ChatVertexAI(model="chat-bison")

@@ -14,3 +14,8 @@ dependencies = [
     "langchain-ollama>=0.3.7",
     "python-dotenv>=1.1.1",
 ]
+
+[tool.uv.workspace]
+members = [
+    "search-agent",
+]
